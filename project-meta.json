@@ -10,7 +10,7 @@
   "platform": [
     "github"
   ],
-  "primary_language": "Python",
+  "primary_language": "Markdown",
   "technologies": [
     "hand-written SVG",
     "Markdown"
@@ -18,43 +18,30 @@
   "version": null,
   "license": "MIT",
   "topics": [
-    "ai-agents",
-    "claude-code",
-    "developer-tools",
+    "browser-games",
+    "claude-game-arena",
     "github-profile",
-    "mcp",
-    "portfolio",
     "profile-readme",
-    "readme",
-    "svg"
+    "threejs"
   ],
-  "summary": "Source of the profile README - agent infrastructure, developer tooling and the MCP servers underneath. Every number on the page is traced to the suite run that printed it (see TESTLER.md). Hand-written SVG, no generated stat cards.",
+  "summary": "Source of the GitHub profile README: 21 free browser games, each one made by a single Claude model, each one a single index.html on Three.js r170. Hand-written SVG, no generated stat cards.",
   "key_features": [
-    "Source of the GitHub profile README",
-    "Every number on the page is traced to the suite run that printed it (TESTLER.md)",
-    "Hand-written SVG hero, no generated stat cards"
+    "Showcase of the 21 Claude Game Arena browser games, most visited first",
+    "Every banner links straight to the playable game",
+    "Daily check that the showcase, the games' pages and their metadata agree (denetim/denetle.py)"
   ],
   "media": {
-    "hero": "assets/hero.svg",
-    "screenshots": [
-      "assets/ecosystem.svg"
-    ],
+    "hero": "assets/profile/hero.svg",
+    "screenshots": [],
     "gifs": [],
     "videos": []
   },
   "tests": null,
   "ci": {
     "workflows": [
-      "baglanti.yml",
-      "ci.yml",
-      "denetim.yml",
-      "guvenlik.yml",
-      "haftalik.yml",
-      "projeler.yml",
-      "skill-tarama.yml",
-      "yenile.yml"
+      "denetim.yml"
     ],
-    "badge": "https://github.com/Furkiozknn/Furkiozknn/actions/workflows/ci.yml/badge.svg"
+    "badge": "https://github.com/Furkiozknn/Furkiozknn/actions/workflows/denetim.yml/badge.svg"
   },
   "docs": {
     "readme": "README.md",
@@ -66,16 +53,16 @@
     "license_file": "LICENSE"
   },
   "social": {
-    "headline": "A profile page where every number is checkable.",
+    "headline": "21 free browser games, each made by one Claude model.",
     "hashtags": [
-      "github",
-      "opensource"
+      "browsergames",
+      "threejs"
     ],
-    "primary_link": "https://github.com/Furkiozknn/Furkiozknn"
+    "primary_link": "https://furkiozknn.github.io/"
   },
   "provenance": {
-    "generated_at": "2026-09-22",
-    "generator": "schema/uret.py",
+    "generated_at": "2026-11-23",
+    "generator": "hand-written",
     "rule": "mechanical fields read from the repository and the GitHub API; editorial fields hand-written and reviewed; no field is generated from a guess"
   }
 }

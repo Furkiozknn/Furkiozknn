@@ -1,1 +1,0 @@
-<testsuites><testsuite name="pytest" tests="1"><testcase classname="t" name="a"><rerunFailure message="timeout"/></testcase></testsuite></testsuites>

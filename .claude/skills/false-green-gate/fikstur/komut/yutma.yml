@@ -1,4 +1,0 @@
-jobs:
-  t:
-    steps:
-      - run: python3 -m pytest -q || true

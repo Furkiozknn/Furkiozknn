@@ -1,4 +1,0 @@
-jobs:
-  t:
-    steps:
-      - run: pytest -q | tee out.log

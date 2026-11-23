@@ -3,7 +3,7 @@
 # Gruplama bilerek: her action icin ayri PR, 25 Eylul 2026'da hesapta 36
 # acik Dependabot PR'i demekti ve her biri elle birlestirilmeyi bekliyordu.
 # Tek grup ayrica upload-artifact / download-artifact gibi birlikte
-# yukselmesi gereken ciftleri ayni PR'da tutar. Kural schema/politika.py'de.
+# yukselmesi gereken ciftleri ayni PR'da tutar.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
