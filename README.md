@@ -69,8 +69,8 @@ No install, no account: every game opens in a browser tab. The six newest are pr
 <a href="https://furkiozknn.github.io/isik-kafesi/"><img src="assets/games/isik-kafesi.jpg" width="100%" alt="Işık Kafesi: neon arena brawler, made with Claude Code. Click to play in the browser."></a>
 <br>
 <b>Işık Kafesi</b> · <sub>neon arena brawler</sub><br>
-<b>Strike, dash and parry through waves of enemies in a square neon arena, and pick a power-up between waves.</b><br>
-<sub>Kare bir neon arenada dalga dalga gelen düşmanlara vur, atıl, mermileri savuştur; dalga aralarında bir güç seç.</sub>
+<b>Strike, dash and parry through waves of enemies in a square neon arena, and pick a power-up between waves. Daily run with a shared seed, and a hot-seat duel for two.</b><br>
+<sub>Kare bir neon arenada dalga dalga gelen düşmanlara vur, atıl, mermileri savuştur; dalga aralarında bir güç seç. Herkesin aynı başlangıçla oynadığı günlük koşu ve iki kişilik sıralı düello var.</sub>
 <p>
 <a href="https://furkiozknn.github.io/isik-kafesi/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-3FD4DC?style=for-the-badge" width="60%" alt="Play Işık Kafesi in the browser"></a>
 </p>
@@ -79,7 +79,7 @@ No install, no account: every game opens in a browser tab. The six newest are pr
 <a href="https://github.com/Furkiozknn/isik-kafesi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Işık Kafesi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.1.0 · 116/116 core tests pass</sub>
+<sub>Prototype v0.2.0 · 121/121 core tests pass</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/cep-ligi/"><img src="assets/games/cep-ligi.jpg" width="100%" alt="Cep Ligi: 4-a-side arcade football, made with Claude Code. Click to play in the browser."></a>
