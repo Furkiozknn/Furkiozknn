@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 14 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 15 browser games."></a>
 
 <p align="center">
-<b>14 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The seven newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 14 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni yedi oyun Aralık 2026 prototipleri.</sub>
+<b>15 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The eight newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 15 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni sekiz oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 14 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 15 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The seven newest are 
 
 ### New · Yeni
 
-<sub>Seven prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan yedi prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Eight prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan sekiz prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -149,7 +149,22 @@ No install, no account: every game opens in a browser tab. The seven newest are 
 </p>
 <sub>Prototype v0.1.0 · 15/15 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/kizil-viraj/"><img src="assets/games/kizil-viraj.jpg" width="100%" alt="Kızıl Viraj: low-poly arcade racer at sunset, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Kızıl Viraj</b> · <sub>sunset arcade racer</sub><br>
+<b>Drift with the handbrake, find your line and beat your own ghost on three short tracks. Time trials with medals, races against three AI cars, and two-player split screen on one keyboard.</b><br>
+<sub>El freniyle kay, çizgini bul, üç kısa pistte kendi hayaletini geç. Madalyalı zamana karşı, üç yapay zekâ rakiple yarış ve aynı klavyede iki kişilik bölünmüş ekran.</sub>
+<p>
+<a href="https://furkiozknn.github.io/kizil-viraj/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Kızıl Viraj in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/kizil-viraj"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Kızıl Viraj on itch.io"></a>
+<a href="https://github.com/Furkiozknn/kizil-viraj"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kızıl Viraj source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+</p>
+<sub>Prototype v0.1.0 · core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
+</td>
 </tr>
 </table>
 
