@@ -25,9 +25,9 @@
     "profile-readme",
     "threejs"
   ],
-  "summary": "Source of the GitHub profile README: 24 free browser games made with AI (Claude Code). Four new prototypes on GitHub Pages and itch.io, twenty earlier Three.js games on itch.io. Hand-written SVG, no generated stat cards.",
+  "summary": "Source of the GitHub profile README: 26 free browser games made with AI (Claude Code). Six new prototypes on GitHub Pages and itch.io, twenty earlier Three.js games on itch.io. Hand-written SVG, no generated stat cards.",
   "key_features": [
-    "Showcase of the four newest games with a playable link, an itch.io page and open source",
+    "Showcase of the six newest games with a playable link, an itch.io page and open source",
     "List of the twenty earlier Claude Game Arena games, each linked to its itch.io page",
     "Daily check that the showcase, the play pages and the public repositories agree (denetim/denetle.py)"
   ],
@@ -54,7 +54,7 @@
     "license_file": "LICENSE"
   },
   "social": {
-    "headline": "24 free browser games made with AI (Claude Code).",
+    "headline": "26 free browser games made with AI (Claude Code).",
     "hashtags": [
       "browsergames",
       "threejs"

@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 24 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 26 browser games."></a>
 
 <p align="center">
-<b>24 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The four newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 24 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni dört oyun Aralık 2026 prototipleri.</sub>
+<b>26 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The six newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 26 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni altı oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 24 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 26 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The four newest are p
 
 ### New · Yeni
 
-<sub>Four prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan dört prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Six prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan altı prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -96,6 +96,40 @@ No install, no account: every game opens in a browser tab. The four newest are p
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
 <sub>Prototype v0.1.1 · 1873/1873 checks pass</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/minik-kiyamet/"><img src="assets/games/minik-kiyamet.jpg" width="100%" alt="Minik Kıyamet: toy-city disaster sandbox, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Minik Kıyamet</b> · <sub>toy-city disaster sandbox</sub><br>
+<b>Generate a toy city from a seed, drop meteors, quakes, floods, tornadoes, fires and lightning on it, then repair it. No win or lose.</b><br>
+<sub>Tohumdan oyuncak bir şehir üret; üstüne göktaşı, deprem, sel, hortum, yangın ve yıldırım gönder, sonra onar. Kazanmak ya da kaybetmek yok.</sub>
+<p>
+<a href="https://furkiozknn.github.io/minik-kiyamet/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-FFC21A?style=for-the-badge" width="60%" alt="Play Minik Kıyamet in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/minik-kiyamet"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Minik Kıyamet on itch.io"></a>
+<a href="https://github.com/Furkiozknn/minik-kiyamet"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Minik Kıyamet source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+</p>
+<sub>Prototype v0.1.0 · 56 fps on Intel UHD</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/isik-kafesi/"><img src="assets/games/isik-kafesi.jpg" width="100%" alt="Işık Kafesi: neon arena brawler, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Işık Kafesi</b> · <sub>neon arena brawler</sub><br>
+<b>Strike, dash and parry through waves of enemies in a square neon arena, and pick a power-up between waves.</b><br>
+<sub>Kare bir neon arenada dalga dalga gelen düşmanlara vur, atıl, mermileri savuştur; dalga aralarında bir güç seç.</sub>
+<p>
+<a href="https://furkiozknn.github.io/isik-kafesi/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-3FD4DC?style=for-the-badge" width="60%" alt="Play Işık Kafesi in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/isik-kafesi"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Işık Kafesi on itch.io"></a>
+<a href="https://github.com/Furkiozknn/isik-kafesi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Işık Kafesi source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
+</p>
+<sub>Prototype v0.1.0 · 116/116 core tests pass</sub>
 </td>
 </tr>
 </table>
