@@ -61,7 +61,7 @@ No install, no account: every game opens in a browser tab. The five newest are p
 <a href="https://github.com/Furkiozknn/minik-kiyamet"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Minik Kıyamet source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.1.0 · 56 fps on Intel UHD</sub>
+<sub>Prototype v0.2.0 · 56 fps on Intel UHD</sub>
 </td>
 </tr>
 <tr>
