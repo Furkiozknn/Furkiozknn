@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 18 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 19 browser games."></a>
 
 <p align="center">
-<b>18 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The eleven newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 18 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on bir oyun Aralık 2026 prototipleri.</sub>
+<b>19 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The twelve newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 19 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on iki oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 18 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 19 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The eleven newest are
 
 ### New · Yeni
 
-<sub>Eleven prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on bir prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Twelve prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on iki prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -217,7 +217,22 @@ No install, no account: every game opens in a browser tab. The eleven newest are
 </p>
 <sub>Prototype v0.1.0 · 38/38 rule tests pass · needs a keyboard and mouse</sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/kor-izi/"><img src="assets/games/kor-izi.jpg" width="100%" alt="Kor İzi: top-down drift survival in a night desert, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Kor İzi</b> · <sub>drift survival at night</sub><br>
+<b>Drift to leave a trail of embers that burns the horde. The hot trail also pulls the horde toward you, and staying on your own trail blows a tyre. Hold out for eight minutes until dawn. Solo or two players on one keyboard.</b><br>
+<sub>Kay, arkanda kor izi bırak, sürüyü yak. Sıcak iz sürüyü üstüne çeker; kendi izinde kalırsan lastik patlar. Sekiz dakika, şafağa kadar dayan. Tek kişi ya da aynı klavyede iki kişi.</sub>
+<p>
+<a href="https://furkiozknn.github.io/kor-izi/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Kor İzi in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/kor-izi"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Kor İzi on itch.io"></a>
+<a href="https://github.com/Furkiozknn/kor-izi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kor İzi source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+</p>
+<sub>Prototype v0.1.0 · core tests pass · needs a keyboard</sub>
+</td>
 </tr>
 </table>
 
