@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 27 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 28 browser games."></a>
 
 <p align="center">
-<b>27 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The seven newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 27 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni yedi oyun Aralık 2026 prototipleri.</sub>
+<b>28 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The eight newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 28 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni sekiz oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 27 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 28 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The seven newest are 
 
 ### New · Yeni
 
-<sub>Seven prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan yedi prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Eight prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan sekiz prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -149,7 +149,22 @@ No install, no account: every game opens in a browser tab. The seven newest are 
 </p>
 <sub>Prototype v0.1.0 · 34/34 core tests pass · 60 fps on Intel UHD</sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/kopuk-ve-telve/"><img src="assets/games/kopuk-ve-telve.jpg" width="100%" alt="Köpük ve Telve: coffee-house fortune sim, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Köpük ve Telve</b> · <sub>coffee-house fortune sim</sub><br>
+<b>Raise the foam on a cezve of Turkish coffee without boiling over, then read the shapes in the grounds for ten regulars whose stories follow your readings.</b><br>
+<sub>Cezvede kahveyi taşırmadan köpürt, sonra fincandaki telve şekillerini yorumla; on müşterinin hikâyesi falına göre değişir.</sub>
+<p>
+<a href="https://furkiozknn.github.io/kopuk-ve-telve/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-E0A830?style=for-the-badge" width="60%" alt="Play Köpük ve Telve in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/kopuk-ve-telve"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Köpük ve Telve on itch.io"></a>
+<a href="https://github.com/Furkiozknn/kopuk-ve-telve"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Köpük ve Telve source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Canvas_2D-one_index.html-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with Canvas 2D">
+</p>
+<sub>Prototype v0.1.0 · 57 fps on Intel UHD · mouse, touch or Space</sub>
+</td>
 </tr>
 </table>
 
