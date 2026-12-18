@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 12 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 13 browser games."></a>
 
 <p align="center">
-<b>12 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The five newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 12 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni beş oyun Aralık 2026 prototipleri.</sub>
+<b>13 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The six newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 13 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni altı oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 12 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 13 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The five newest are p
 
 ### New · Yeni
 
-<sub>Five prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan beş prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Six prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan altı prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -115,7 +115,22 @@ No install, no account: every game opens in a browser tab. The five newest are p
 </p>
 <sub>Prototype v0.2.0 · 79/79 core tests pass · needs a Turkish keyboard (or the no-diacritics setting)</sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/kiyiya-vuranlar/"><img src="assets/games/kiyiya-vuranlar.jpg" width="100%" alt="Kıyıya Vuranlar: island survival game, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Kıyıya Vuranlar</b> · <sub>Island survival</sub><br>
+<b>Shipwrecked on a beach: gather sticks and stones, craft tools, get through the cold nights and build a raft to escape in 20-30 minutes. Fire keeps you warm but its light draws the crabs. Solo or two players on one screen.</b><br>
+<sub>Gemi battı, kumsala vurdun: dal ve taş topla, alet yap, soğuk geceleri atlat ve 20-30 dakikada sal kurup kaç. Ateş ısıtır ama ışığı yengeçleri çeker. Tek kişi ya da aynı ekranda iki kişi.</sub>
+<p>
+<a href="https://furkiozknn.github.io/kiyiya-vuranlar/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Kıyıya Vuranlar in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/kiyiya-vuranlar"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Kıyıya Vuranlar on itch.io"></a>
+<a href="https://github.com/Furkiozknn/kiyiya-vuranlar"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kıyıya Vuranlar source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
+</p>
+<sub>Prototype v0.1.0 · 102/102 logic checks pass · needs a keyboard</sub>
+</td>
 </tr>
 </table>
 
