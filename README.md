@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 26 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 27 browser games."></a>
 
 <p align="center">
-<b>26 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The six newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 26 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni altı oyun Aralık 2026 prototipleri.</sub>
+<b>27 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The seven newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 27 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni yedi oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 26 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 27 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The six newest are pr
 
 ### New · Yeni
 
-<sub>Six prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan altı prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Seven prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan yedi prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -131,6 +131,25 @@ No install, no account: every game opens in a browser tab. The six newest are pr
 </p>
 <sub>Prototype v0.1.0 · 116/116 core tests pass</sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/cep-ligi/"><img src="assets/games/cep-ligi.jpg" width="100%" alt="Cep Ligi: 4-a-side arcade football, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Cep Ligi</b> · <sub>4-a-side arcade football</sub><br>
+<b>Pass, lob and charge your shot in a walled cage pitch where the ball never goes out. Versus AI, a three-round cup and two-player on one keyboard.</b><br>
+<sub>Topun dışarı çıkmadığı kafesli sahada pas ver, aşırt, şutu güçlendir. Bilgisayara karşı maç, üç turluk kupa ve aynı klavyede iki kişilik oyun.</sub>
+<p>
+<a href="https://furkiozknn.github.io/cep-ligi/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-35C46A?style=for-the-badge" width="60%" alt="Play Cep Ligi in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/cep-ligi"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Cep Ligi on itch.io"></a>
+<a href="https://github.com/Furkiozknn/cep-ligi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Cep Ligi source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
+</p>
+<sub>Prototype v0.1.0 · 34/34 core tests pass · 60 fps on Intel UHD</sub>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
