@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 31 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 32 browser games."></a>
 
 <p align="center">
-<b>31 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The eleven newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 31 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on bir oyun Aralık 2026 prototipleri.</sub>
+<b>32 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The twelve newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 32 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on iki oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 31 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 32 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The eleven newest are
 
 ### New · Yeni
 
-<sub>Eleven prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on bir prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Twelve prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on iki prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -217,7 +217,22 @@ No install, no account: every game opens in a browser tab. The eleven newest are
 </p>
 <sub>Prototype v0.1.0 · 25/25 tests pass · mouse only</sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/erguvan-bisiklet/"><img src="assets/games/erguvan-bisiklet.jpg" width="100%" alt="Erguvan Bisiklet: cosy bike-rental shop game, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Erguvan Bisiklet</b> · <sub>cosy bike-rental shop</sub><br>
+<b>Fix returning bikes by hand (chain, tyre, brake), then match each rider with the right bike. A neglected bike breaks down on the route.</b><br>
+<sub>Dönen bisikleti elle onar (zincir, lastik, fren), sonra her müşteriye ona uyan bisikleti ver. Bakımsız bisiklet yolda bırakır.</sub>
+<p>
+<a href="https://furkiozknn.github.io/erguvan-bisiklet/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-8A3F82?style=for-the-badge" width="60%" alt="Play Erguvan Bisiklet in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/erguvan-bisiklet"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Erguvan Bisiklet on itch.io"></a>
+<a href="https://github.com/Furkiozknn/erguvan-bisiklet"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Erguvan Bisiklet source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
+</p>
+<sub>Prototype v0.1.0 · 141/141 tests pass · mouse only</sub>
+</td>
 </tr>
 </table>
 
