@@ -103,8 +103,8 @@ No install, no account: every game opens in a browser tab. The six newest are pr
 <a href="https://furkiozknn.github.io/dizgi/"><img src="assets/games/dizgi.jpg" width="100%" alt="Dizgi: Turkish typing shooter, made with Claude Code. Click to play in the browser."></a>
 <br>
 <b>Dizgi</b> · <sub>Turkish typing shooter</sub><br>
-<b>Words drift down the page: type the first letter to lock on, every letter is a hit, and a finished word bursts apart. Ten-wave campaign with a proverb boss, endless mode, a daily challenge and a hot-seat duel.</b><br>
-<sub>Kelimeler sayfaya doğru gelir: ilk harfi yazınca kilitlenirsin, her harf bir vuruş, biten kelime saçılarak patlar. Atasözü patronlu 10 dalgalık sefer, sonsuz mod, günlük meydan okuma ve sırayla düello.</sub>
+<b>Words drift down the page: type the first letter to lock on, every letter is a hit, and a finished word bursts apart. Ten-wave campaign with a proverb boss, endless mode, a daily challenge, a hot-seat duel and a two-player mode on one keyboard.</b><br>
+<sub>Kelimeler sayfaya doğru gelir: ilk harfi yazınca kilitlenirsin, her harf bir vuruş, biten kelime saçılarak patlar. Atasözü patronlu 10 dalgalık sefer, sonsuz mod, günlük meydan okuma, sırayla düello ve iki kişinin tek klavyede oynadığı eşli mod.</sub>
 <p>
 <a href="https://furkiozknn.github.io/dizgi/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Dizgi in the browser"></a>
 </p>
@@ -113,7 +113,7 @@ No install, no account: every game opens in a browser tab. The six newest are pr
 <a href="https://github.com/Furkiozknn/dizgi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Dizgi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
 </p>
-<sub>Prototype v0.2.0 · 79/79 core tests pass · needs a Turkish keyboard (or the no-diacritics setting)</sub>
+<sub>Prototype v0.3.0 · 83/83 core tests pass · needs a Turkish keyboard (or the no-diacritics setting)</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kiyiya-vuranlar/"><img src="assets/games/kiyiya-vuranlar.jpg" width="100%" alt="Kıyıya Vuranlar: island survival game, made with Claude Code. Click to play in the browser."></a>
