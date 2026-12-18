@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 11 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 12 browser games."></a>
 
 <p align="center">
-<b>11 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The four newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 11 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni dört oyun Aralık 2026 prototipleri.</sub>
+<b>12 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The five newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 12 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni beş oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 11 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 12 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The four newest are p
 
 ### New · Yeni
 
-<sub>Four prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan dört prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Five prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan beş prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -97,6 +97,25 @@ No install, no account: every game opens in a browser tab. The four newest are p
 </p>
 <sub>Prototype v0.1.0 · 34/34 core tests pass · 60 fps on Intel UHD</sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/dizgi/"><img src="assets/games/dizgi.jpg" width="100%" alt="Dizgi: Turkish typing shooter, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Dizgi</b> · <sub>Turkish typing shooter</sub><br>
+<b>Words drift down the page: type the first letter to lock on, every letter is a hit, and a finished word bursts apart. Ten-wave campaign with a proverb boss, endless mode, a daily challenge and a hot-seat duel.</b><br>
+<sub>Kelimeler sayfaya doğru gelir: ilk harfi yazınca kilitlenirsin, her harf bir vuruş, biten kelime saçılarak patlar. Atasözü patronlu 10 dalgalık sefer, sonsuz mod, günlük meydan okuma ve sırayla düello.</sub>
+<p>
+<a href="https://furkiozknn.github.io/dizgi/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Dizgi in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/dizgi"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Dizgi on itch.io"></a>
+<a href="https://github.com/Furkiozknn/dizgi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Dizgi source code on GitHub"></a>
+<img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
+</p>
+<sub>Prototype v0.2.0 · 79/79 core tests pass · needs a Turkish keyboard (or the no-diacritics setting)</sub>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
