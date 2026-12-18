@@ -45,7 +45,7 @@ No install, no account: every game opens in a browser tab. The five newest are p
 <a href="https://github.com/Furkiozknn/pirpir"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Pırpır: Dalgasırtı Koşusu source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.1.1 · 60 fps on Intel UHD</sub>
+<sub>Prototype v0.2.0 · 60 fps on Intel UHD</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/minik-kiyamet/"><img src="assets/games/minik-kiyamet.jpg" width="100%" alt="Minik Kıyamet: toy-city disaster sandbox, made with Claude Code. Click to play in the browser."></a>
