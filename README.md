@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 19 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 20 browser games."></a>
 
 <p align="center">
-<b>19 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The twelve newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 19 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on iki oyun Aralık 2026 prototipleri.</sub>
+<b>20 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The thirteen newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 20 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on üç oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 19 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 20 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The twelve newest are
 
 ### New · Yeni
 
-<sub>Twelve prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on iki prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Thirteen prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on üç prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -233,6 +233,25 @@ No install, no account: every game opens in a browser tab. The twelve newest are
 </p>
 <sub>Prototype v0.1.1 · core tests pass · needs a keyboard</sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/buz-hatti/"><img src="assets/games/buz-hatti.jpg" width="100%" alt="Buz Hattı: side-view train defence on a snowy night, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Buz Hattı</b> · <sub>train defence on a snowy night</sub><br>
+<b>The train never stops and a horde runs after it. Shovel coal to keep the pressure up, shoot what climbs onto the roof, cut the last wagon loose when it drags you down, and reach the last station with as many passengers as you can. Solo or two players on one keyboard.</b><br>
+<sub>Tren durmadan gider, sürü arkasından koşar. Kürek atıp basıncı yüksek tut, çatıya çıkanı vur, ağırlaşınca son vagonu ayır ve Son Durak'a en çok yolcuyla var. Tek kişi ya da aynı klavyede iki kişi.</sub>
+<p>
+<a href="https://furkiozknn.github.io/buz-hatti/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Buz Hattı in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/buz-hatti"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Buz Hattı on itch.io"></a>
+<a href="https://github.com/Furkiozknn/buz-hatti"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Buz Hattı source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
+</p>
+<sub>Prototype v0.1.0 · 21/21 core tests pass · needs a keyboard and mouse</sub>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
