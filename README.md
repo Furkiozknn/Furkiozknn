@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 29 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 31 browser games."></a>
 
 <p align="center">
-<b>29 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The nine newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 29 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni dokuz oyun Aralık 2026 prototipleri.</sub>
+<b>31 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The eleven newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 31 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on bir oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 29 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 31 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The nine newest are p
 
 ### New · Yeni
 
-<sub>Nine prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan dokuz prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Eleven prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on bir prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -182,6 +182,40 @@ No install, no account: every game opens in a browser tab. The nine newest are p
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
 <sub>Prototype v0.1.0 · 465/465 tests pass</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/kardelen-bakkali/"><img src="assets/games/kardelen-bakkali.jpg" width="100%" alt="Kardelen Bakkalı: first-person corner-shop sim, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Kardelen Bakkalı</b> · <sub>first-person corner-shop sim</sub><br>
+<b>Run a small shop in a snowy neighbourhood: stock shelves, scan baskets at the till, count out the change, order tomorrow's goods.</b><br>
+<sub>Karlı bir mahallede küçük bir bakkal işlet: rafları doldur, kasada okut, para üstünü say, yarının malını ısmarla.</sub>
+<p>
+<a href="https://furkiozknn.github.io/kardelen-bakkali/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-4E7A5C?style=for-the-badge" width="60%" alt="Play Kardelen Bakkalı in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/kardelen-bakkali"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Kardelen Bakkalı on itch.io"></a>
+<a href="https://github.com/Furkiozknn/kardelen-bakkali"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kardelen Bakkalı source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
+</p>
+<sub>Prototype v0.1.0 · 1563/1563 tests pass · keyboard and mouse</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/aktar/"><img src="assets/games/aktar.jpg" width="100%" alt="Aktar: cosy herb-and-spice shop game, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Aktar</b> · <sub>cosy herb-and-spice shop</sub><br>
+<b>Customers tell you what ails them. Scoop herbs from the jars, weigh the blend on a spring scale and get the ratio right.</b><br>
+<sub>Müşteri derdini söyler. Kaşıkla kavanozdan al, yaylı terazide tart, karışımın oranını tuttur.</sub>
+<p>
+<a href="https://furkiozknn.github.io/aktar/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-B5651D?style=for-the-badge" width="60%" alt="Play Aktar in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/aktar"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Aktar on itch.io"></a>
+<a href="https://github.com/Furkiozknn/aktar"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Aktar source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
+</p>
+<sub>Prototype v0.1.0 · 25/25 tests pass · mouse only</sub>
 </td>
 <td width="50%" valign="top"></td>
 </tr>
