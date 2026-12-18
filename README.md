@@ -163,7 +163,7 @@ No install, no account: every game opens in a browser tab. The eight newest are 
 <a href="https://github.com/Furkiozknn/kizil-viraj"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kızıl Viraj source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.1.0 · core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
+<sub>Prototype v0.1.1 · core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
 </td>
 </tr>
 </table>
