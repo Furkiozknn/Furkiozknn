@@ -95,7 +95,7 @@ No install, no account: every game opens in a browser tab. The eleven newest are
 <a href="https://github.com/Furkiozknn/cep-ligi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Cep Ligi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.1.0 · 34/34 core tests pass · 60 fps on Intel UHD</sub>
+<sub>Prototype v0.2.0 · 34/34 core tests pass · 60 fps on Intel UHD</sub>
 </td>
 </tr>
 <tr>
