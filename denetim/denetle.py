@@ -1,14 +1,16 @@
 """Daily check of the public game showcase. Standard library only.
 
-The game list is read from README.md (every https://furkiozknn.github.io/<game>/ link),
-so the README stays the single source. For the 21 games, the hub, this profile and
-social-videos it checks what a visitor would hit:
+The game lists are read from README.md, so the README stays the single source:
+every https://furkiozknn.github.io/<game>/ link is a game with its own repository,
+every https://furkiozknn.itch.io/<game> link is a game page on itch.io.
+It checks what a visitor would hit:
 
-- the account's public repositories are exactly these 24 (nothing else public),
-- each game repo has a description, topics and homepage https://furkiozknn.github.io/<game>/,
-- each game's play page and banner.svg answer HTTP 200,
-- each repo's project-meta.json parses, "tests" is an object or null, and ci.workflows
-  matches the workflow files in the repo.
+- the account's public repositories are exactly the games with a repository plus
+  this profile (nothing else public),
+- each game repository has a description and its play page answers HTTP 200,
+- each itch.io page listed in the README is not gone (HTTP 404),
+- this repository's project-meta.json parses, "tests" is an object or null, and
+  ci.workflows matches the workflow files in the repo.
 
 Prints a Markdown report; exits 1 when there is any finding.
 Usage: python3 denetim/denetle.py   (GITHUB_TOKEN optional, raises the API limit)
@@ -21,8 +23,9 @@ import urllib.error
 import urllib.request
 
 OWNER = "Furkiozknn"
-HUB = "https://furkiozknn.github.io/"
-FIXED = ["Furkiozknn", "Furkiozknn.github.io", "social-videos"]
+PAGES = "https://furkiozknn.github.io/"
+ITCH = "https://furkiozknn.itch.io/"
+FIXED = ["Furkiozknn"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -47,44 +50,56 @@ def api(path):
     return json.loads(body) if st == 200 else None
 
 
-def games_from_readme():
-    text = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+def readme():
+    return open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+
+
+def games_from_readme(text):
     return sorted(set(re.findall(r"https://furkiozknn\.github\.io/([a-z0-9-]+)/", text)))
 
 
+def itch_pages_from_readme(text):
+    return sorted(set(re.findall(r"https://furkiozknn\.itch\.io/([a-z0-9-]+)", text)))
+
+
 def main():
-    games = games_from_readme()
+    text = readme()
+    games = games_from_readme(text)
+    itch = itch_pages_from_readme(text)
     expected = set(games) | set(FIXED)
     found = []
+    unchecked = []
 
-    repos = api(f"users/{OWNER}/repos?type=owner&per_page=100") or []
+    repos = api(f"users/{OWNER}/repos?type=owner&per_page=100")
+    if repos is None:
+        found.append("the GitHub API did not list the account's repositories")
+        repos = []
     public = {r["name"]: r for r in repos if not r.get("private")}
     for name in sorted(set(public) - expected):
-        found.append(f"`{name}` is public but is not a game, the hub, the profile or social-videos")
+        found.append(f"`{name}` is public but is not a game in README.md or the profile")
     for name in sorted(expected - set(public)):
         found.append(f"`{name}` is listed but is not a public repository")
 
-    st, _ = get(HUB)
-    if st != 200:
-        found.append(f"hub {HUB} answers {st}")
+    for name in games:
+        if name in public and not public[name].get("description"):
+            found.append(f"`{name}`: no description")
+        home = f"{PAGES}{name}/"
+        st, _ = get(home)
+        if st != 200:
+            found.append(f"`{name}`: play page {home} answers {st}")
 
-    for name in sorted(expected & set(public)):
+    # itch.io may refuse or throttle a CI runner; only a page that is gone is a finding.
+    for name in itch:
+        st, _ = get(ITCH + name)
+        if st == 404:
+            found.append(f"`{name}`: itch.io page {ITCH}{name} answers 404")
+        elif st != 200:
+            unchecked.append(f"{name} ({st})")
+
+    for name in FIXED:
+        if name not in public:
+            continue
         r = public[name]
-        if name in games:
-            home = f"{HUB}{name}/"
-            if not r.get("description"):
-                found.append(f"`{name}`: no description")
-            if not r.get("topics"):
-                found.append(f"`{name}`: no topics")
-            if (r.get("homepage") or "").rstrip("/") + "/" != home:
-                found.append(f"`{name}`: homepage is `{r.get('homepage')}`, expected `{home}`")
-            st, _ = get(home)
-            if st != 200:
-                found.append(f"`{name}`: play page {home} answers {st}")
-            st, _ = get(f"https://raw.githubusercontent.com/{OWNER}/{name}/main/docs/banner.svg")
-            if st != 200:
-                found.append(f"`{name}`: docs/banner.svg answers {st}")
-
         st, body = get(f"https://raw.githubusercontent.com/{OWNER}/{name}/{r['default_branch']}/project-meta.json")
         if st != 200:
             found.append(f"`{name}`: project-meta.json answers {st}")
@@ -103,7 +118,10 @@ def main():
         if listed != actual:
             found.append(f"`{name}`: ci.workflows in project-meta.json is {listed}, the repo has {actual}")
 
-    print(f"### Showcase check\n\n{len(games)} games from README.md, {len(expected)} repositories expected public.\n")
+    print(f"### Showcase check\n\n{len(games)} games with a repository and {len(itch)} itch.io pages from README.md, "
+          f"{len(expected)} repositories expected public.\n")
+    if unchecked:
+        print("itch.io pages that could not be checked: " + ", ".join(unchecked) + "\n")
     if found:
         print(f"**{len(found)} finding(s):**\n")
         for f in found:

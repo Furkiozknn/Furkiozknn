@@ -3,7 +3,7 @@
   "id": "Furkiozknn",
   "owner": "Furkiozknn",
   "repository": "https://github.com/Furkiozknn/Furkiozknn",
-  "homepage": "https://furkiozknn.github.io/",
+  "homepage": "https://furkiozknn.itch.io/",
   "releases": "https://github.com/Furkiozknn/Furkiozknn/releases",
   "status": "active",
   "category": "profile",
@@ -25,11 +25,11 @@
     "profile-readme",
     "threejs"
   ],
-  "summary": "Source of the GitHub profile README: 21 free browser games, each one made by a single Claude model, each one a single index.html on Three.js r170. Hand-written SVG, no generated stat cards.",
+  "summary": "Source of the GitHub profile README: 24 free browser games made with AI (Claude Code). Four new prototypes on GitHub Pages and itch.io, twenty earlier Three.js games on itch.io. Hand-written SVG, no generated stat cards.",
   "key_features": [
-    "Showcase of the 21 Claude Game Arena browser games, most visited first",
-    "Every banner links straight to the playable game",
-    "Daily check that the showcase, the games' pages and their metadata agree (denetim/denetle.py)"
+    "Showcase of the four newest games with a playable link, an itch.io page and open source",
+    "List of the twenty earlier Claude Game Arena games, each linked to its itch.io page",
+    "Daily check that the showcase, the play pages and the public repositories agree (denetim/denetle.py)"
   ],
   "media": {
     "hero": "assets/profile/hero.svg",
@@ -54,15 +54,15 @@
     "license_file": "LICENSE"
   },
   "social": {
-    "headline": "21 free browser games, each made by one Claude model.",
+    "headline": "24 free browser games made with AI (Claude Code).",
     "hashtags": [
       "browsergames",
       "threejs"
     ],
-    "primary_link": "https://furkiozknn.github.io/"
+    "primary_link": "https://furkiozknn.itch.io/"
   },
   "provenance": {
-    "generated_at": "2026-11-23",
+    "generated_at": "2026-12-18",
     "generator": "hand-written",
     "rule": "mechanical fields read from the repository and the GitHub API; editorial fields hand-written and reviewed; no field is generated from a guess"
   }
