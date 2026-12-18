@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 15 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 16 browser games."></a>
 
 <p align="center">
-<b>15 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The eight newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 15 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni sekiz oyun Aralık 2026 prototipleri.</sub>
+<b>16 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The nine newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 16 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni dokuz oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 15 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 16 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The eight newest are 
 
 ### New · Yeni
 
-<sub>Eight prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan sekiz prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Nine prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan dokuz prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -165,6 +165,25 @@ No install, no account: every game opens in a browser tab. The eight newest are 
 </p>
 <sub>Prototype v0.1.1 · core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/tek-balta/"><img src="assets/games/tek-balta.jpg" width="100%" alt="Tek Balta: one-hit axe duel on a foggy bridge, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Tek Balta</b> · <sub>one-hit axe duel</sub><br>
+<b>One hit kills and there is no parry: only spacing, timing and the back step, which opens a short counter-attack window. First to five wins. Solo against bots or two players on one keyboard.</b><br>
+<sub>Tek vuruş öldürür, savuşturma yok: yalnız mesafe, zamanlama ve kısa bir karşı atak penceresi açan geri adım. Beş baltayı ilk alan kazanır. Tek kişi botlara karşı ya da iki kişi aynı klavyede.</sub>
+<p>
+<a href="https://furkiozknn.github.io/tek-balta/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Tek Balta in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/tek-balta"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Tek Balta on itch.io"></a>
+<a href="https://github.com/Furkiozknn/tek-balta"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Tek Balta source code on GitHub"></a>
+<img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
+</p>
+<sub>Prototype v0.1.0 · 14/14 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
