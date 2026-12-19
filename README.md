@@ -79,7 +79,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/isik-kafesi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Işık Kafesi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.2.0 · 121/121 core tests pass</sub>
+<sub>Prototype v0.3.0 · 127/127 core tests pass</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/cep-ligi/"><img src="assets/games/cep-ligi.jpg" width="100%" alt="Cep Ligi: 4-a-side arcade football, made with Claude Code. Click to play in the browser."></a>
@@ -181,7 +181,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/tek-balta"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Tek Balta source code on GitHub"></a>
 <img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
 </p>
-<sub>Prototype v0.1.1 · 15/15 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
+<sub>Prototype v0.2.0 · 17/17 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kopmasin/"><img src="assets/games/kopmasin.jpg" width="100%" alt="Kopmasın!: two tow trucks tied by one rope, made with Claude Code. Click to play in the browser."></a>
