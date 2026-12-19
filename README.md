@@ -231,7 +231,7 @@ No install, no account: every game opens in a browser tab. The thirteen newest a
 <a href="https://github.com/Furkiozknn/kor-izi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kor İzi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.1.1 · core tests pass · needs a keyboard</sub>
+<sub>Prototype v0.2.0 · core tests pass · needs a keyboard</sub>
 </td>
 </tr>
 <tr>
