@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 20 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 21 browser games."></a>
 
 <p align="center">
-<b>20 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The thirteen newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 20 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on üç oyun Aralık 2026 prototipleri.</sub>
+<b>21 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The fourteen newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 21 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on dört oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 20 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 21 games"></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ No install, no account: every game opens in a browser tab. The thirteen newest a
 
 ### New · Yeni
 
-<sub>Thirteen prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on üç prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Fourteen prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on dört prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
@@ -251,7 +251,22 @@ No install, no account: every game opens in a browser tab. The thirteen newest a
 </p>
 <sub>Prototype v0.1.0 · 21/21 core tests pass · needs a keyboard and mouse</sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/ocak-nobeti/"><img src="assets/games/ocak-nobeti.jpg" width="100%" alt="Ocak Nöbeti: side-view dig-and-defend game, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Ocak Nöbeti</b> · <sub>dig by day, defend by night</sub><br>
+<b>Mine by day, hold the hearth by night. The twist: every tunnel you dig becomes a road for the creatures, drawn on screen before nightfall. Fill tunnels, plant spikes and towers on the path, and survive six nights. Solo or two players on one keyboard.</b><br>
+<sub>Gündüz kaz, gece ocağı koru. Kazdığın her tünel gece yaratıkların yolu olur ve yol akşamdan ekranda görünür. Tüneli doldur, yola kazık ve kule kur, altı geceyi atlat. Tek kişi ya da aynı klavyede iki kişi.</sub>
+<p>
+<a href="https://furkiozknn.github.io/ocak-nobeti/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-FFC21A?style=for-the-badge" width="60%" alt="Play Ocak Nöbeti in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/ocak-nobeti"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Ocak Nöbeti on itch.io"></a>
+<a href="https://github.com/Furkiozknn/ocak-nobeti"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Ocak Nöbeti source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
+</p>
+<sub>Prototype v0.1.0 · 93/93 logic checks pass · needs a keyboard</sub>
+</td>
 </tr>
 </table>
 
