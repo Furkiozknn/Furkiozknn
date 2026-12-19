@@ -45,7 +45,7 @@ No install, no account: every game opens in a browser tab. The thirteen newest a
 <a href="https://github.com/Furkiozknn/pirpir"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Pırpır: Dalgasırtı Koşusu source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.2.0 · 60 fps on Intel UHD</sub>
+<sub>Prototype v0.3.0 · 60 fps on Intel UHD</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/minik-kiyamet/"><img src="assets/games/minik-kiyamet.jpg" width="100%" alt="Minik Kıyamet: toy-city disaster sandbox, made with Claude Code. Click to play in the browser."></a>
@@ -61,7 +61,7 @@ No install, no account: every game opens in a browser tab. The thirteen newest a
 <a href="https://github.com/Furkiozknn/minik-kiyamet"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Minik Kıyamet source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.2.0 · 56 fps on Intel UHD</sub>
+<sub>Prototype v0.3.0 · 56 fps on Intel UHD</sub>
 </td>
 </tr>
 <tr>
@@ -113,7 +113,7 @@ No install, no account: every game opens in a browser tab. The thirteen newest a
 <a href="https://github.com/Furkiozknn/dizgi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Dizgi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
 </p>
-<sub>Prototype v0.3.0 · 83/83 core tests pass · needs a Turkish keyboard (or the no-diacritics setting)</sub>
+<sub>Prototype v0.3.1 · 83/83 core tests pass · needs a Turkish keyboard (or the no-diacritics setting)</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kiyiya-vuranlar/"><img src="assets/games/kiyiya-vuranlar.jpg" width="100%" alt="Kıyıya Vuranlar: island survival game, made with Claude Code. Click to play in the browser."></a>
@@ -147,7 +147,7 @@ No install, no account: every game opens in a browser tab. The thirteen newest a
 <a href="https://github.com/Furkiozknn/tebesir-kalesi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Tebeşir Kalesi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
 </p>
-<sub>Prototype v0.1.0 · 15/15 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
+<sub>Prototype v0.2.0 · 18/18 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kizil-viraj/"><img src="assets/games/kizil-viraj.jpg" width="100%" alt="Kızıl Viraj: low-poly arcade racer at sunset, made with Claude Code. Click to play in the browser."></a>
