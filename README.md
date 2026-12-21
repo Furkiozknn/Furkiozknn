@@ -45,7 +45,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/pirpir"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Pırpır: Dalgasırtı Koşusu source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.3.0 · 60 fps on Intel UHD</sub>
+<sub>Prototype v0.4.0 · 60 fps on Intel UHD</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/minik-kiyamet/"><img src="assets/games/minik-kiyamet.jpg" width="100%" alt="Minik Kıyamet: toy-city disaster sandbox, made with Claude Code. Click to play in the browser."></a>
@@ -61,7 +61,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/minik-kiyamet"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Minik Kıyamet source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.3.0 · 56 fps on Intel UHD</sub>
+<sub>Prototype v0.4.0 · 60 fps on Intel UHD</sub>
 </td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/kiyiya-vuranlar"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kıyıya Vuranlar source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.1.0 · 102/102 logic checks pass · needs a keyboard</sub>
+<sub>Prototype v0.2.0 · 109/109 logic checks pass · needs a keyboard</sub>
 </td>
 </tr>
 <tr>
@@ -215,7 +215,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/zombi-salgini"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Zombi Salgını source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.1.0 · 38/38 rule tests pass · needs a keyboard and mouse</sub>
+<sub>Prototype v0.2.0 · 50/50 rule tests pass · needs a keyboard and mouse</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kor-izi/"><img src="assets/games/kor-izi.jpg" width="100%" alt="Kor İzi: top-down drift survival in a night desert, made with Claude Code. Click to play in the browser."></a>
@@ -231,7 +231,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/kor-izi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kor İzi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.2.0 · core tests pass · needs a keyboard</sub>
+<sub>Prototype v0.3.0 · core tests pass · needs a keyboard</sub>
 </td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/buz-hatti"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Buz Hattı source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.1.0 · 21/21 core tests pass · needs a keyboard and mouse</sub>
+<sub>Prototype v0.1.1 · 21/21 core tests pass · needs a keyboard and mouse</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/ocak-nobeti/"><img src="assets/games/ocak-nobeti.jpg" width="100%" alt="Ocak Nöbeti: side-view dig-and-defend game, made with Claude Code. Click to play in the browser."></a>
@@ -265,7 +265,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 <a href="https://github.com/Furkiozknn/ocak-nobeti"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Ocak Nöbeti source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.1.0 · 93/93 logic checks pass · needs a keyboard</sub>
+<sub>Prototype v0.2.0 · 100/100 logic checks pass · needs a keyboard</sub>
 </td>
 </tr>
 </table>
