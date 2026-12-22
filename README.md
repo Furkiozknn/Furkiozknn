@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 21 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 22 browser games."></a>
 
 <p align="center">
-<b>21 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The fourteen newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 21 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on dört oyun Aralık 2026 prototipleri.</sub>
+<b>22 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The fifteen newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 22 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on beş oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 21 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 22 games"></a>
 </p>
 
 <p align="center">
@@ -27,10 +27,26 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 
 ### New · Yeni
 
-<sub>Fourteen prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on dört prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Fifteen prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on beş prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/hexkingdom/"><img src="assets/games/hexkingdom.jpg" width="100%" alt="Hexkingdom: 3D hex island builder and tower defense, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Hexkingdom</b> · <sub>island builder, tower defense</sub><br>
+<b>Draw three land cards by day, grow your island and place buildings next to the right neighbours. By night skeletons climb out of their graves: hold the castle with towers and soldiers for fifteen nights. Mouse or touch, English and Turkish.</b><br>
+<sub>Gündüz üç arazi kartı çek, adanı büyüt, binaları doğru komşunun yanına kur. Gece mezarlardan iskeletler çıkar: kuleler ve askerlerle kaleyi on beş gece koru. Fare ya da dokunmatik, Türkçe ve İngilizce.</sub>
+<p>
+<a href="https://furkiozknn.github.io/hexkingdom/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-FFC21A?style=for-the-badge" width="60%" alt="Play Hexkingdom in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/hexkingdom"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Hexkingdom on itch.io"></a>
+<a href="https://github.com/Furkiozknn/hexkingdom"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Hexkingdom source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+</p>
+<sub>Prototype v0.2.0 · 7/7 core tests pass · 56 fps on Intel UHD · touch controls</sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/pirpir/"><img src="assets/games/pirpir.jpg" width="100%" alt="Pırpır: Dalgasırtı Koşusu: 3D endless runner, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -47,6 +63,8 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.4.0 · 60 fps on Intel UHD</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/minik-kiyamet/"><img src="assets/games/minik-kiyamet.jpg" width="100%" alt="Minik Kıyamet: toy-city disaster sandbox, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -63,8 +81,6 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.4.0 · 60 fps on Intel UHD</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/isik-kafesi/"><img src="assets/games/isik-kafesi.jpg" width="100%" alt="Işık Kafesi: neon arena brawler, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -81,6 +97,8 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.3.0 · 127/127 core tests pass</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/cep-ligi/"><img src="assets/games/cep-ligi.jpg" width="100%" alt="Cep Ligi: 4-a-side arcade football, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -97,8 +115,6 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.2.0 · 34/34 core tests pass · 60 fps on Intel UHD</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/dizgi/"><img src="assets/games/dizgi.jpg" width="100%" alt="Dizgi: Turkish typing shooter, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -115,6 +131,8 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.3.1 · 83/83 core tests pass · needs a Turkish keyboard (or the no-diacritics setting)</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kiyiya-vuranlar/"><img src="assets/games/kiyiya-vuranlar.jpg" width="100%" alt="Kıyıya Vuranlar: island survival game, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -131,8 +149,6 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.2.0 · 109/109 logic checks pass · needs a keyboard</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/tebesir-kalesi/"><img src="assets/games/tebesir-kalesi.jpg" width="100%" alt="Tebeşir Kalesi: 2v2 chalkboard arena game, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -149,6 +165,8 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.2.0 · 18/18 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kizil-viraj/"><img src="assets/games/kizil-viraj.jpg" width="100%" alt="Kızıl Viraj: low-poly arcade racer at sunset, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -165,8 +183,6 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.1.1 · core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/tek-balta/"><img src="assets/games/tek-balta.jpg" width="100%" alt="Tek Balta: one-hit axe duel on a foggy bridge, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -183,6 +199,8 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.2.0 · 17/17 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kopmasin/"><img src="assets/games/kopmasin.jpg" width="100%" alt="Kopmasın!: two tow trucks tied by one rope, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -199,8 +217,6 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.1.0 · 172/172 logic checks pass · needs a keyboard</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/zombi-salgini/"><img src="assets/games/zombi-salgini.jpg" width="100%" alt="Zombi Salgını: top-down night-city zombie survival run, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -217,6 +233,8 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.2.0 · 50/50 rule tests pass · needs a keyboard and mouse</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/kor-izi/"><img src="assets/games/kor-izi.jpg" width="100%" alt="Kor İzi: top-down drift survival in a night desert, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -233,8 +251,6 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.3.0 · core tests pass · needs a keyboard</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/buz-hatti/"><img src="assets/games/buz-hatti.jpg" width="100%" alt="Buz Hattı: side-view train defence on a snowy night, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -251,6 +267,8 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.1.1 · 21/21 core tests pass · needs a keyboard and mouse</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/ocak-nobeti/"><img src="assets/games/ocak-nobeti.jpg" width="100%" alt="Ocak Nöbeti: side-view dig-and-defend game, made with Claude Code. Click to play in the browser."></a>
 <br>
@@ -267,6 +285,7 @@ No install, no account: every game opens in a browser tab. The fourteen newest a
 </p>
 <sub>Prototype v0.2.0 · 100/100 logic checks pass · needs a keyboard</sub>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
