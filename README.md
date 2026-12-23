@@ -20,7 +20,7 @@ No install, no account: every game opens in a browser tab. The sixteen newest ar
 </p>
 
 <p align="center">
-<sub>I make these games on my own with AI, and short videos about them. I also make mini series in Turkish: <b>Kendi Cenazem</b> was the first, and more are coming one after another on the same channels. · Oyunları tek başıma, yapay zekâ ile yapıyorum; kısa videolarını da çekiyorum. Mini diziler de yapıyorum: ilki <b>Kendi Cenazem</b>, yenileri aynı kanallarda peş peşe gelecek.</sub>
+<sub>I make these games on my own with AI, and short videos about them. I also make mini series in Turkish; new ones are coming one after another on the same channels. · Oyunları tek başıma, yapay zekâ ile yapıyorum; kısa videolarını da çekiyorum. Mini diziler de yapıyorum; yenileri aynı kanallarda peş peşe gelecek.</sub>
 </p>
 
 <picture>
