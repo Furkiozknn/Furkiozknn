@@ -1,4 +1,4 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 23 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 23 browser games."></a>
 
 <p align="center">
 <b>23 free browser games made with AI (Claude Code).</b><br>
@@ -11,11 +11,16 @@ No install, no account: every game opens in a browser tab. The sixteen newest ar
 </p>
 
 <p align="center">
-<a href="https://www.youtube.com/channel/UCoMTPUVFzVZLUltVWAGRDQA"><img src="https://img.shields.io/badge/YouTube-EN-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel, in English"></a>
-<a href="https://www.instagram.com/furkiozkan/"><img src="https://img.shields.io/badge/Instagram-TR-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @furkiozkan, in Turkish"></a>
-<a href="https://x.com/Furkiozkann"><img src="https://img.shields.io/badge/X-%40Furkiozkann-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @Furkiozkann, in English"></a>
+<a href="https://www.youtube.com/@furkiozkan"><img src="https://img.shields.io/badge/YouTube-%40furkiozkan-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel @furkiozkan"></a>
+<a href="https://www.instagram.com/furkiozkan/"><img src="https://img.shields.io/badge/Instagram-%40furkiozkan-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @furkiozkan"></a>
+<a href="https://www.tiktok.com/@furkiozkan"><img src="https://img.shields.io/badge/TikTok-%40furkiozkan-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok @furkiozkan"></a>
+<a href="https://x.com/Furkiozkann"><img src="https://img.shields.io/badge/X-%40Furkiozkann-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @Furkiozkann"></a>
 <a href="https://buymeacoffee.com/furkiozkann"><img src="https://img.shields.io/badge/Support-Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=0E0D0B" alt="Support the games on Buy Me a Coffee"></a>
 <a href="https://furkiozknn.itch.io/"><img src="https://img.shields.io/badge/All_games-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="All games on itch.io"></a>
+</p>
+
+<p align="center">
+<sub>I make these games on my own with AI, and short videos about them. My mini series <b>Kendi Cenazem</b> (in Turkish) is coming out on the same channels. · Oyunları tek başıma, yapay zekâ ile yapıyorum; kısa videolarını da çekiyorum. Mini dizim <b>Kendi Cenazem</b> de aynı kanallarda yayınlanıyor.</sub>
 </p>
 
 <picture>
@@ -376,7 +381,10 @@ Chase the cat that stole a jeweller's ring over bazaar domes, rooftops and laund
 <sub>
   <a href="https://furkiozknn.itch.io/">All games on itch.io</a> ·
   <a href="https://github.com/Furkiozknn?tab=repositories">All repositories</a> ·
-  <a href="https://x.com/Furkiozkann">@Furkiozkann</a> ·
+  <a href="https://www.youtube.com/@furkiozkan">YouTube</a> ·
+  <a href="https://www.instagram.com/furkiozkan/">Instagram</a> ·
+  <a href="https://www.tiktok.com/@furkiozkan">TikTok</a> ·
+  <a href="https://x.com/Furkiozkann">X</a> ·
   <a href="https://buymeacoffee.com/furkiozkann">Buy me a coffee</a>
 </sub>
 
