@@ -1,9 +1,9 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furkiozkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 23 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furkiozkan: I make games and mini series with AI. Android soon. Yapay zekâ ile oyunlar ve mini diziler yapıyorum. Android yakında."></a>
 
 <p align="center">
-<b>23 free browser games made with AI (Claude Code).</b><br>
+<b>23 free games made with AI (Claude Code). Play them in the browser now; Android versions are on the way, the App Store comes later.</b><br>
 No install, no account: every game opens in a browser tab. The sixteen newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 23 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on altı oyun Aralık 2026 prototipleri.</sub>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 23 ücretsiz oyun. Şimdi tarayıcıda oynanıyor; Android sürümleri hazırlanıyor, App Store daha sonra. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on altı oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@ No install, no account: every game opens in a browser tab. The sixteen newest ar
 </p>
 
 <p align="center">
-<sub>I make these games on my own with AI, and short videos about them. My mini series <b>Kendi Cenazem</b> (in Turkish) is coming out on the same channels. · Oyunları tek başıma, yapay zekâ ile yapıyorum; kısa videolarını da çekiyorum. Mini dizim <b>Kendi Cenazem</b> de aynı kanallarda yayınlanıyor.</sub>
+<sub>I make these games on my own with AI, and short videos about them. I also make mini series in Turkish: <b>Kendi Cenazem</b> was the first, and more are coming one after another on the same channels. · Oyunları tek başıma, yapay zekâ ile yapıyorum; kısa videolarını da çekiyorum. Mini diziler de yapıyorum: ilki <b>Kendi Cenazem</b>, yenileri aynı kanallarda peş peşe gelecek.</sub>
 </p>
 
 <picture>
