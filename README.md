@@ -1,13 +1,13 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 22 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki Özkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 23 browser games."></a>
 
 <p align="center">
-<b>22 free browser games made with AI (Claude Code).</b><br>
-No install, no account: every game opens in a browser tab. The fifteen newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 22 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on beş oyun Aralık 2026 prototipleri.</sub>
+<b>23 free browser games made with AI (Claude Code).</b><br>
+No install, no account: every game opens in a browser tab. The sixteen newest are prototypes from December 2026.<br>
+<sub>Yapay zekâ (Claude Code) ile yapılmış 23 ücretsiz tarayıcı oyunu. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on altı oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 22 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 23 games"></a>
 </p>
 
 <p align="center">
@@ -27,10 +27,10 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 
 ### New · Yeni
 
-<sub>Fifteen prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on beş prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
+<sub>Sixteen prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on altı prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
-<b>What's new:</b> all fifteen new games have touch controls and an English menu. Also new: a tournament in Tebeşir Kalesi, a frozen lake in Tek Balta, a second island in Kıyıya Vuranlar, three stadiums in Cep Ligi, three locomotives to unlock in Buz Hattı, and drifting on touch screens in Kızıl Viraj.<br>
-<sub>Yenilikler: yeni on beş oyunun hepsinde dokunmatik kontrol ve İngilizce menü var. Tebeşir Kalesi'ne turnuva, Tek Balta'ya donmuş göl, Kıyıya Vuranlar'a ikinci ada, Cep Ligi'ne üç stadyum, Buz Hattı'na oynadıkça açılan üç lokomotif, Kızıl Viraj'a dokunmatikte kayma geldi.</sub>
+<b>What's new:</b> Karabaş, a sheepdog herding game. All sixteen new games have touch controls and an English menu. Also new: a tournament in Tebeşir Kalesi, a frozen lake in Tek Balta, a second island in Kıyıya Vuranlar, three stadiums in Cep Ligi, three locomotives to unlock in Buz Hattı, and drifting on touch screens in Kızıl Viraj.<br>
+<sub>Yenilikler: çoban köpeği oyunu Karabaş eklendi. Yeni on altı oyunun hepsinde dokunmatik kontrol ve İngilizce menü var. Tebeşir Kalesi'ne turnuva, Tek Balta'ya donmuş göl, Kıyıya Vuranlar'a ikinci ada, Cep Ligi'ne üç stadyum, Buz Hattı'na oynadıkça açılan üç lokomotif, Kızıl Viraj'a dokunmatikte kayma geldi.</sub>
 
 <sub>Touch controls have not been tried on a real phone yet. Playing with two on one keyboard needs a computer. · Dokunmatik kontroller henüz gerçek telefonda denenmedi. Tek klavyede iki kişi oynamak için bilgisayar gerekir.</sub>
 
@@ -290,7 +290,22 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 </p>
 <sub>Keyboard or touch · 1 player, or 2 on one keyboard · about 15 minutes · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · yaklaşık 15 dakika · Türkçe ve İngilizce</sub>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<a href="https://furkiozknn.github.io/karabas/"><img src="assets/games/karabas.jpg" width="100%" alt="Karabaş: 3D sheepdog herding game, made with Claude Code. Click to play in the browser."></a>
+<br>
+<b>Karabaş</b> · <sub>3D sheepdog herding</sub><br>
+<b>You are the shepherd's dog. Sheep run away from you, so get behind them, gather the flock, bark at stubborn rams and wolves, and bring everyone into the fold before sunset.</b><br>
+<sub>Çoban köpeği sensin. Koyunlar senden kaçar: arkalarına geç, sürüyü topla, inatçı koça ve kurda havla, güneş batmadan herkesi ağıla sok.</sub>
+<p>
+<a href="https://furkiozknn.github.io/karabas/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-3FD4DC?style=for-the-badge" width="60%" alt="Play Karabaş in the browser"></a>
+</p>
+<p>
+<a href="https://furkiozknn.itch.io/karabas"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Karabaş on itch.io"></a>
+<a href="https://github.com/Furkiozknn/karabas"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Karabaş source code on GitHub"></a>
+<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+</p>
+<sub>Mouse, touch or keyboard · 1 player · English and Turkish<br>Fare, dokunmatik ya da klavye · tek kişi · Türkçe ve İngilizce</sub>
+</td>
 </tr>
 </table>
 
