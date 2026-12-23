@@ -29,14 +29,19 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 
 <sub>Fifteen prototypes from December 2026, made with Claude Code. Click a picture to play on GitHub Pages; each game is also on itch.io and its source is open. · Aralık 2026'dan on beş prototip, Claude Code ile yapıldı. GitHub Pages'te oynamak için resme tıkla; her oyun itch.io'da da var ve kaynak kodu açık.</sub>
 
+<b>What's new:</b> all fifteen new games have touch controls and an English menu. Also new: a tournament in Tebeşir Kalesi, a frozen lake in Tek Balta, a second island in Kıyıya Vuranlar, three stadiums in Cep Ligi, three locomotives to unlock in Buz Hattı, and drifting on touch screens in Kızıl Viraj.<br>
+<sub>Yenilikler: yeni on beş oyunun hepsinde dokunmatik kontrol ve İngilizce menü var. Tebeşir Kalesi'ne turnuva, Tek Balta'ya donmuş göl, Kıyıya Vuranlar'a ikinci ada, Cep Ligi'ne üç stadyum, Buz Hattı'na oynadıkça açılan üç lokomotif, Kızıl Viraj'a dokunmatikte kayma geldi.</sub>
+
+<sub>Touch controls have not been tried on a real phone yet. Playing with two on one keyboard needs a computer. · Dokunmatik kontroller henüz gerçek telefonda denenmedi. Tek klavyede iki kişi oynamak için bilgisayar gerekir.</sub>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/hexkingdom/"><img src="assets/games/hexkingdom.jpg" width="100%" alt="Hexkingdom: 3D hex island builder and tower defense, made with Claude Code. Click to play in the browser."></a>
 <br>
 <b>Hexkingdom</b> · <sub>island builder, tower defense</sub><br>
-<b>Draw three land cards by day, grow your island and place buildings next to the right neighbours. By night skeletons climb out of their graves: hold the castle with towers and soldiers for fifteen nights. Mouse or touch, English and Turkish.</b><br>
-<sub>Gündüz üç arazi kartı çek, adanı büyüt, binaları doğru komşunun yanına kur. Gece mezarlardan iskeletler çıkar: kuleler ve askerlerle kaleyi on beş gece koru. Fare ya da dokunmatik, Türkçe ve İngilizce.</sub>
+<b>Draw three land cards by day, grow your island and place buildings next to the right neighbours. By night skeletons climb out of their graves: hold the castle with towers and soldiers for fifteen nights.</b><br>
+<sub>Gündüz üç arazi kartı çek, adanı büyüt, binaları doğru komşunun yanına kur. Gece mezarlardan iskeletler çıkar: kuleler ve askerlerle kaleyi on beş gece koru.</sub>
 <p>
 <a href="https://furkiozknn.github.io/hexkingdom/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-FFC21A?style=for-the-badge" width="60%" alt="Play Hexkingdom in the browser"></a>
 </p>
@@ -45,7 +50,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/hexkingdom"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Hexkingdom source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.2.0 · 7/7 core tests pass · 56 fps on Intel UHD · touch controls</sub>
+<sub>Mouse or touch · 1 player · English and Turkish<br>Fare ya da dokunmatik · tek kişi · Türkçe ve İngilizce</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/pirpir/"><img src="assets/games/pirpir.jpg" width="100%" alt="Pırpır: Dalgasırtı Koşusu: 3D endless runner, made with Claude Code. Click to play in the browser."></a>
@@ -59,9 +64,9 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <p>
 <a href="https://furkiozknn.itch.io/pirpir"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Pırpır: Dalgasırtı Koşusu on itch.io"></a>
 <a href="https://github.com/Furkiozknn/pirpir"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Pırpır: Dalgasırtı Koşusu source code on GitHub"></a>
-<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.4.0 · 60 fps on Intel UHD</sub>
+<sub>Keyboard or touch · 1 player · English and Turkish<br>Klavye ya da dokunmatik · tek kişi · Türkçe ve İngilizce</sub>
 </td>
 </tr>
 <tr>
@@ -69,17 +74,17 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://furkiozknn.github.io/minik-kiyamet/"><img src="assets/games/minik-kiyamet.jpg" width="100%" alt="Minik Kıyamet: toy-city disaster sandbox, made with Claude Code. Click to play in the browser."></a>
 <br>
 <b>Minik Kıyamet</b> · <sub>toy-city disaster sandbox</sub><br>
-<b>Generate a toy city from a seed, drop meteors, quakes, floods, tornadoes, fires and lightning on it, then repair it. No win or lose.</b><br>
-<sub>Tohumdan oyuncak bir şehir üret; üstüne göktaşı, deprem, sel, hortum, yangın ve yıldırım gönder, sonra onar. Kazanmak ya da kaybetmek yok.</sub>
+<b>Generate a toy city from a seed, drop meteors, quakes, floods, tornadoes, fires and lightning on it, then repair it. Play freely, or take endless demolition orders for three stars.</b><br>
+<sub>Tohumdan oyuncak bir şehir üret; üstüne göktaşı, deprem, sel, hortum, yangın ve yıldırım gönder, sonra onar. Serbest oyna ya da sonu gelmeyen yıkım siparişlerinde üç yıldız topla.</sub>
 <p>
 <a href="https://furkiozknn.github.io/minik-kiyamet/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-FFC21A?style=for-the-badge" width="60%" alt="Play Minik Kıyamet in the browser"></a>
 </p>
 <p>
 <a href="https://furkiozknn.itch.io/minik-kiyamet"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Minik Kıyamet on itch.io"></a>
 <a href="https://github.com/Furkiozknn/minik-kiyamet"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Minik Kıyamet source code on GitHub"></a>
-<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.4.0 · 60 fps on Intel UHD</sub>
+<sub>Mouse or touch · 1 player · English and Turkish<br>Fare ya da dokunmatik · tek kişi · Türkçe ve İngilizce</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/isik-kafesi/"><img src="assets/games/isik-kafesi.jpg" width="100%" alt="Işık Kafesi: neon arena brawler, made with Claude Code. Click to play in the browser."></a>
@@ -95,7 +100,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/isik-kafesi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Işık Kafesi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.3.0 · 127/127 core tests pass</sub>
+<sub>Keyboard and mouse, or touch · 1 player, or 2 taking turns · English and Turkish<br>Klavye ve fare ya da dokunmatik · tek kişi ya da sırayla iki kişi · Türkçe ve İngilizce</sub>
 </td>
 </tr>
 <tr>
@@ -113,12 +118,12 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/cep-ligi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Cep Ligi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.2.0 · 34/34 core tests pass · 60 fps on Intel UHD</sub>
+<sub>Keyboard or touch · 1 player, or 2 on one keyboard · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · Türkçe ve İngilizce</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/dizgi/"><img src="assets/games/dizgi.jpg" width="100%" alt="Dizgi: Turkish typing shooter, made with Claude Code. Click to play in the browser."></a>
 <br>
-<b>Dizgi</b> · <sub>Turkish typing shooter</sub><br>
+<b>Dizgi</b> · <sub>typing shooter</sub><br>
 <b>Words drift down the page: type the first letter to lock on, every letter is a hit, and a finished word bursts apart. Ten-wave campaign with a proverb boss, endless mode, a daily challenge, a hot-seat duel and a two-player mode on one keyboard.</b><br>
 <sub>Kelimeler sayfaya doğru gelir: ilk harfi yazınca kilitlenirsin, her harf bir vuruş, biten kelime saçılarak patlar. Atasözü patronlu 10 dalgalık sefer, sonsuz mod, günlük meydan okuma, sırayla düello ve iki kişinin tek klavyede oynadığı eşli mod.</sub>
 <p>
@@ -129,7 +134,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/dizgi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Dizgi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
 </p>
-<sub>Prototype v0.3.1 · 83/83 core tests pass · needs a Turkish keyboard (or the no-diacritics setting)</sub>
+<sub>Keyboard, or the on-screen keyboard · 1 player, or 2 taking turns or on one keyboard · English and Turkish<br>Klavye ya da ekran klavyesi · tek kişi, sırayla ya da tek klavyede iki kişi · Türkçe ve İngilizce</sub>
 </td>
 </tr>
 <tr>
@@ -137,8 +142,8 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://furkiozknn.github.io/kiyiya-vuranlar/"><img src="assets/games/kiyiya-vuranlar.jpg" width="100%" alt="Kıyıya Vuranlar: island survival game, made with Claude Code. Click to play in the browser."></a>
 <br>
 <b>Kıyıya Vuranlar</b> · <sub>Island survival</sub><br>
-<b>Shipwrecked on a beach: gather sticks and stones, craft tools, get through the cold nights and build a raft to escape in 20-30 minutes. Fire keeps you warm but its light draws the crabs. Solo or two players on one screen.</b><br>
-<sub>Gemi battı, kumsala vurdun: dal ve taş topla, alet yap, soğuk geceleri atlat ve 20-30 dakikada sal kurup kaç. Ateş ısıtır ama ışığı yengeçleri çeker. Tek kişi ya da aynı ekranda iki kişi.</sub>
+<b>Shipwrecked on a beach: gather sticks and stones, craft tools, get through the cold nights and escape by raft or by lighting a signal fire. Fire keeps you warm but its light draws the crabs. Solo or two players on one screen.</b><br>
+<sub>Gemi battı, kumsala vurdun: dal ve taş topla, alet yap, soğuk geceleri atlat; sal kurup kaç ya da işaret ateşi yak. Ateş ısıtır ama ışığı yengeçleri çeker. Tek kişi ya da aynı ekranda iki kişi.</sub>
 <p>
 <a href="https://furkiozknn.github.io/kiyiya-vuranlar/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Kıyıya Vuranlar in the browser"></a>
 </p>
@@ -147,7 +152,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/kiyiya-vuranlar"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kıyıya Vuranlar source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.2.0 · 109/109 logic checks pass · needs a keyboard</sub>
+<sub>Keyboard or touch · 1 player, or 2 on one keyboard · 20-30 minutes · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · 20-30 dakika · Türkçe ve İngilizce</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/tebesir-kalesi/"><img src="assets/games/tebesir-kalesi.jpg" width="100%" alt="Tebeşir Kalesi: 2v2 chalkboard arena game, made with Claude Code. Click to play in the browser."></a>
@@ -163,7 +168,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/tebesir-kalesi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Tebeşir Kalesi source code on GitHub"></a>
 <img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
 </p>
-<sub>Prototype v0.2.0 · 18/18 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
+<sub>Keyboard or touch · 1 player, or 2 on one keyboard · 3-minute matches · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · 3 dakikalık maçlar · Türkçe ve İngilizce</sub>
 </td>
 </tr>
 <tr>
@@ -179,9 +184,9 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <p>
 <a href="https://furkiozknn.itch.io/kizil-viraj"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Kızıl Viraj on itch.io"></a>
 <a href="https://github.com/Furkiozknn/kizil-viraj"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kızıl Viraj source code on GitHub"></a>
-<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.1.1 · core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
+<sub>Keyboard or touch · 1 player, or 2 on one keyboard · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · Türkçe ve İngilizce</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/tek-balta/"><img src="assets/games/tek-balta.jpg" width="100%" alt="Tek Balta: one-hit axe duel on a foggy bridge, made with Claude Code. Click to play in the browser."></a>
@@ -197,7 +202,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/tek-balta"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Tek Balta source code on GitHub"></a>
 <img src="https://img.shields.io/badge/HTML5-Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Built with HTML5 Canvas">
 </p>
-<sub>Prototype v0.2.0 · 17/17 core tests pass · 60 fps on Intel UHD · needs a keyboard</sub>
+<sub>Keyboard or touch · 1 player, or 2 on one keyboard · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · Türkçe ve İngilizce</sub>
 </td>
 </tr>
 <tr>
@@ -205,8 +210,8 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://furkiozknn.github.io/kopmasin/"><img src="assets/games/kopmasin.jpg" width="100%" alt="Kopmasın!: two tow trucks tied by one rope, made with Claude Code. Click to play in the browser."></a>
 <br>
 <b>Kopmasın!</b> · <sub>rope-tied co-op driving</sub><br>
-<b>Two little tow trucks tied together by one rope: it pulls when it goes taut, and if it snaps you are back at the last checkpoint. Nine short levels of pits, crates and gates. Two players on one keyboard, or solo with a helper truck.</b><br>
-<sub>İki küçük çekici, tek halat: gerilince çeker, koparsa son kontrol noktasına dönersiniz. Çukurlu, kasalı, kapılı dokuz kısa bölüm. İki kişi aynı klavyede ya da tek kişi yardımcı arabayla.</sub>
+<b>Two little tow trucks tied together by one rope: it pulls when it goes taut, and if it snaps you are back at the last checkpoint. Fifteen short levels of pits, crates and gates, plus a night shift against robots. Two players on one keyboard, or solo with a helper truck.</b><br>
+<sub>İki küçük çekici, tek halat: gerilince çeker, koparsa son kontrol noktasına dönersiniz. Çukurlu, kasalı, kapılı on beş kısa bölüm ve robotlara karşı gece mesaisi. İki kişi aynı klavyede ya da tek kişi yardımcı arabayla.</sub>
 <p>
 <a href="https://furkiozknn.github.io/kopmasin/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Kopmasın! in the browser"></a>
 </p>
@@ -215,14 +220,14 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/kopmasin"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kopmasın! source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.1.0 · 172/172 logic checks pass · needs a keyboard</sub>
+<sub>Keyboard or touch · 1 player, or 2 on one keyboard · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · Türkçe ve İngilizce</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/zombi-salgini/"><img src="assets/games/zombi-salgini.jpg" width="100%" alt="Zombi Salgını: top-down night-city zombie survival run, made with Claude Code. Click to play in the browser."></a>
 <br>
 <b>Zombi Salgını</b> · <sub>night-city zombie survival</sub><br>
-<b>Every run builds a new city at night: find three radio batteries, cross to the evacuation pad, call the helicopter and hold out until it lands. Gunfire attracts zombies, the crowbar is silent. Solo or two players on one screen.</b><br>
-<sub>Her koşuda yeni bir gece şehri: üç telsiz pilini bul, tahliye pistine ulaş, helikopteri çağır ve gelene kadar dayan. Silah sesi zombileri çeker, levye sessizdir. Tek kişi ya da iki kişi aynı ekranda.</sub>
+<b>Every run builds a new city at night: find four radio batteries before you freeze, cross to the evacuation pad, call the helicopter and hold out until it lands. Gunfire attracts zombies, the crowbar is silent. Solo or two players on one screen.</b><br>
+<sub>Her koşuda yeni bir gece şehri: donmadan dört telsiz pilini bul, tahliye pistine ulaş, helikopteri çağır ve gelene kadar dayan. Silah sesi zombileri çeker, levye sessizdir. Tek kişi ya da iki kişi aynı ekranda.</sub>
 <p>
 <a href="https://furkiozknn.github.io/zombi-salgini/"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_%C2%B7_OYNA-F0577D?style=for-the-badge" width="60%" alt="Play Zombi Salgını in the browser"></a>
 </p>
@@ -231,7 +236,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/zombi-salgini"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Zombi Salgını source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.2.0 · 50/50 rule tests pass · needs a keyboard and mouse</sub>
+<sub>Keyboard and mouse, or touch · 1 player, or 2 on one keyboard · English and Turkish<br>Klavye ve fare ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · Türkçe ve İngilizce</sub>
 </td>
 </tr>
 <tr>
@@ -247,9 +252,9 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <p>
 <a href="https://furkiozknn.itch.io/kor-izi"><img src="https://img.shields.io/badge/itch.io-play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Kor İzi on itch.io"></a>
 <a href="https://github.com/Furkiozknn/kor-izi"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Kor İzi source code on GitHub"></a>
-<img src="https://img.shields.io/badge/Three.js-one_index.html-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Built with Three.js">
 </p>
-<sub>Prototype v0.3.0 · core tests pass · needs a keyboard</sub>
+<sub>Keyboard or touch · 1 player, or 2 on one keyboard · 8 minutes to dawn · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · şafağa 8 dakika · Türkçe ve İngilizce</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://furkiozknn.github.io/buz-hatti/"><img src="assets/games/buz-hatti.jpg" width="100%" alt="Buz Hattı: side-view train defence on a snowy night, made with Claude Code. Click to play in the browser."></a>
@@ -265,7 +270,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/buz-hatti"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Buz Hattı source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.1.1 · 21/21 core tests pass · needs a keyboard and mouse</sub>
+<sub>Keyboard and mouse, or touch · 1 player, or 2 on one keyboard · English and Turkish<br>Klavye ve fare ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · Türkçe ve İngilizce</sub>
 </td>
 </tr>
 <tr>
@@ -283,7 +288,7 @@ No install, no account: every game opens in a browser tab. The fifteen newest ar
 <a href="https://github.com/Furkiozknn/ocak-nobeti"><img src="https://img.shields.io/badge/Source-code-1A1712?style=for-the-badge&logo=github&logoColor=F1ECE2" alt="Ocak Nöbeti source code on GitHub"></a>
 <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Built with Godot">
 </p>
-<sub>Prototype v0.2.0 · 100/100 logic checks pass · needs a keyboard</sub>
+<sub>Keyboard or touch · 1 player, or 2 on one keyboard · about 15 minutes · English and Turkish<br>Klavye ya da dokunmatik · tek kişi ya da tek klavyede iki kişi · yaklaşık 15 dakika · Türkçe ve İngilizce</sub>
 </td>
 <td width="50%" valign="top"></td>
 </tr>
