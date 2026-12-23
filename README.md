@@ -1,9 +1,9 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furkiozkan: I make games and mini series with AI. Android soon. Yapay zekâ ile oyunlar ve mini diziler yapıyorum. Android yakında."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furkiozkan: I build the games I think up. Some turn into mini series. Aklıma gelen oyunu yapar, hikâyesi olanı diziye çeviririm. Android yakında."></a>
 
 <p align="center">
-<b>23 free games made with AI (Claude Code). Play them in the browser now; Android versions are on the way, the App Store comes later.</b><br>
+<b>I build the games I think up, and when an idea has a story in it, it becomes a mini series. No team: just me, my computer and AI (Claude Code). 23 games are already free to play. Android is next, then the App Store.</b><br>
 No install, no account: every game opens in a browser tab. The sixteen newest are prototypes from December 2026.<br>
-<sub>Yapay zekâ (Claude Code) ile yapılmış 23 ücretsiz oyun. Şimdi tarayıcıda oynanıyor; Android sürümleri hazırlanıyor, App Store daha sonra. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on altı oyun Aralık 2026 prototipleri.</sub>
+<sub>Aklıma gelen oyunu yapar, hikâyesi olanı diziye çeviririm. Ekip yok: ben, bilgisayarım ve yapay zekâ (Claude Code). 23 oyun şimdiden ücretsiz oynanıyor. Yakında Android'de, ardından App Store'da. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on altı oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
