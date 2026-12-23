@@ -1,4 +1,4 @@
-<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furki: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 23 browser games."></a>
+<a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furkiozkan: I make free browser games with AI (Claude Code). Yapay zekâ (Claude Code) ile ücretsiz tarayıcı oyunları yapıyorum. 23 browser games."></a>
 
 <p align="center">
 <b>23 free browser games made with AI (Claude Code).</b><br>
