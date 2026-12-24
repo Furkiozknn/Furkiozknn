@@ -1,13 +1,13 @@
 <a href="https://furkiozknn.itch.io/"><img src="assets/profile/hero.svg" width="100%" alt="Furkiozkan: I build the games I think up. Some turn into mini series. Aklıma gelen oyunu yapar, hikâyesi olanı diziye çeviririm. Android yakında."></a>
 
 <p align="center">
-<b>I build the games I think up, and when an idea has a story in it, it becomes a mini series. No team: just me, my computer and AI (Claude Code). 23 games are already free to play. Android is next, then the App Store.</b><br>
+<b>I build the games I think up, and when an idea has a story in it, it becomes a mini series. No team: just me, my computer and AI (Claude Code). 16 games are already free to play. Android is next, then the App Store.</b><br>
 No install, no account: every game opens in a browser tab. The sixteen newest are prototypes from December 2026.<br>
-<sub>Aklıma gelen oyunu yapar, hikâyesi olanı diziye çeviririm. Ekip yok: ben, bilgisayarım ve yapay zekâ (Claude Code). 23 oyun şimdiden ücretsiz oynanıyor. Yakında Android'de, ardından App Store'da. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on altı oyun Aralık 2026 prototipleri.</sub>
+<sub>Aklıma gelen oyunu yapar, hikâyesi olanı diziye çeviririm. Ekip yok: ben, bilgisayarım ve yapay zekâ (Claude Code). 16 oyun şimdiden ücretsiz oynanıyor. Yakında Android'de, ardından App Store'da. Kurulum yok, hesap yok; her oyun tarayıcı sekmesinde açılır. En yeni on altı oyun Aralık 2026 prototipleri.</sub>
 </p>
 
 <p align="center">
-<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 23 games"></a>
+<a href="#01--play--oyna"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY_THE_GAMES_%C2%B7_OYUNLARI_OYNA-3FD4DC?style=for-the-badge" width="56%" alt="Jump to the 16 games"></a>
 </p>
 
 <p align="center">
@@ -311,57 +311,6 @@ No install, no account: every game opens in a browser tab. The sixteen newest ar
 </p>
 <sub>Mouse, touch or keyboard · 1 player · English and Turkish<br>Fare, dokunmatik ya da klavye · tek kişi · Türkçe ve İngilizce</sub>
 </td>
-</tr>
-</table>
-
-### Earlier games · Önceki oyunlar
-
-<sub>Seven Three.js games, each one made by a single Claude model: Opus 5.5, Sonnet 5.5, Fable 5.1 or Haiku 5.5. They are hosted on itch.io; click a name to play. · Three.js ile yapılmış yedi oyun; her birini tek bir Claude modeli yaptı. Hepsi itch.io'da; oynamak için ada tıkla.</sub>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://furkiozknn.itch.io/peri-golf">Peri Golf</a></b> · <sub>Claude Fable 5.1</sub><br>
-Putt twelve hand-designed holes among Cappadocia's fairy chimneys, with real physics and hidden shortcuts.<br>
-<sub>Kapadokya peribacaları arasında on iki özel tasarım delikte gerçek fizikle golf oyna, gizli kestirmeleri bul.</sub>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://furkiozknn.itch.io/kale-savunmasi">Hisar</a></b> · <sub>Claude Opus 5.5</sub><br>
-Defend a seaside fortress with archers, cannons and tar cauldrons before a battering ram breaks through the gate.<br>
-<sub>Okçu, top ve katran kazanıyla sahil kalesini savun, koçbaşı kapıyı kırıp içeri girmeden onu durdur.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://furkiozknn.itch.io/topkapi-gecesi">Topkapı Gecesi</a></b> · <sub>Claude Opus 5.5</sub><br>
-Sneak through the palace at night and put the real Spoon-maker's Diamond back before dawn without being caught.<br>
-<sub>Geceleyin sarayda gizlice ilerle, gerçek Kaşıkçı Elması'nı şafaktan önce yakalanmadan yerine koy.</sub>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://furkiozknn.itch.io/kirkpinar">Kırkpınar</a></b> · <sub>Claude Sonnet 5.5</sub><br>
-Wrestle in oil, grip and throw your rival until his back touches the grass, then work toward the golden belt.<br>
-<sub>Yağlı güreşte rakibi tut, çek ve at; sırtı çimene değene kadar sürdür, altın kemere doğru yüksel.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://furkiozknn.itch.io/marti">Martı</a></b> · <sub>Claude Haiku 5.5</sub><br>
-Fly a seagull over the Bosphorus, snatch simit from ferries, dodge the bridges and raise a chick that grows.<br>
-<sub>Boğaz üstünde martıyla uç, vapurlardan simit kap, köprülerden kaç ve uçuştan uçuşa büyüyen yavruyu besle.</sub>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://furkiozknn.itch.io/kapadokya-balonu">Kapadokya Balonu</a></b> · <sub>Claude Opus 5.5</sub><br>
-Pilot a hot-air balloon with no rudder over Cappadocia and ride the wind layer that blows toward your goal.<br>
-<sub>Kapadokya'da dümensiz sıcak hava balonunu uçur, hedefe doğru esen rüzgâr katmanını bulup ona bin.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://furkiozknn.itch.io/carsi-kacisi">Çarşı Kaçışı</a></b> · <sub>Claude Haiku 5.5</sub><br>
-Chase the cat that stole a jeweller's ring over bazaar domes, rooftops and laundry lines across ten levels.<br>
-<sub>Kuyumcunun yüzüğünü çalan kediyi çarşının kubbeleri, çatıları ve çamaşır ipleri üzerinde on bölümde kovala.</sub>
-</td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
